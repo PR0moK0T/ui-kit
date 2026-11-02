@@ -1,0 +1,11 @@
+@use './tokens' as *; 
+
+body {
+  margin: 0;
+  margin-left: 15%;
+  margin-right: 15%;
+  margin-top: 50px;
+  font-family: system-ui, sans-serif;
+  background: $color-bg;
+  color: $color-text;
+}

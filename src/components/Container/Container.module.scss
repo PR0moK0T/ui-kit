@@ -1,0 +1,12 @@
+@use '../../styles/tokens' as *;
+
+.container {
+  width: fit-content;
+  height: fit-content;
+  min-height: 10px;
+  min-width: 10px;
+  background-color: $container-bg;
+  color: $color-text;
+  padding: 16px;
+  border-radius: 10px;
+}
