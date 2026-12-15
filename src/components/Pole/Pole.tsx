@@ -11,7 +11,7 @@ interface PoleProps {
 export const Pole = ({value, onChange, placeholder, type = 'text', disabled}: PoleProps) => {
     return (
         <input
-            className={`${styles.pole} ${disabled ? styles.off : ''}`}
+            className={`${styles.pole} ${disabled ? styles.disabled : ''}`}
             value={value}
             onChange={(e) => onChange(e.target.value)}
             placeholder={placeholder}

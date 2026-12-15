@@ -1,0 +1,9 @@
+@use '../../styles/tokens' as *;
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: $space-4;
+  width: 100%;
+  max-width: 400px;
+}

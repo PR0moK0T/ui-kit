@@ -1,0 +1,5 @@
+ЗАВИСИМОСТИ UI-KIT
+==================
+
+  npm i react-router-dom leaflet react-leaflet
+  npm i -D sass @types/leaflet

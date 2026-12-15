@@ -1,0 +1,14 @@
+@use '../../styles/tokens' as *;
+
+.link {
+  padding: $space-2 $space-4;
+  border-radius: $radius-md;
+  color: $color-text;
+  text-decoration: none;
+  &:hover { background: $container-bg; }
+}
+
+.active {
+  background: $color-primary;
+  &:hover { background: $color-primary; }
+}
