@@ -1,6 +1,6 @@
 import type { ReactNode } from 'react';
 import { NavLink } from 'react-router-dom';
-import styles from './Route.module.scss';
+import styles from "./Link.module.scss";
 
 interface LinkProps {
     to: string;

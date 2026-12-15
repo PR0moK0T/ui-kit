@@ -5,5 +5,5 @@ export * from './components/Form';
 export * from './components/Pagination';
 export * from './components/Modal';
 export * from './components/Link';
-export * from './components/Map';
+export * from './components/List';
 export * from './components/Store';

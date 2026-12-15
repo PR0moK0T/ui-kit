@@ -1,6 +1,7 @@
 import { useState } from 'react';
+import styles from './App.module.scss';
 import { Routes, Route } from 'react-router-dom';
-import { Button, Container, Pole, Form, Pagination, Modal, Link, Map, useModal } from './index';
+import { Button, Container, Pole, Form, Pagination, Modal, Link, List, useModal } from './index';
 
 const HomePage = () => {
     const [text, setText] = useState('');
@@ -8,7 +9,7 @@ const HomePage = () => {
     const { isOpen, open, close } = useModal();
 
     return (
-        <>
+        <div className={styles.page}>
             <Form onSubmit={() => console.log(text)}>
                 <Pole value={text} onChange={setText} placeholder="Введи текст" />
                 <Button type="submit">Отправить</Button>
@@ -20,30 +21,31 @@ const HomePage = () => {
             <Modal isOpen={isOpen} onClose={close} title="Заголовок">
                 <Container>Содержимое окна</Container>
             </Modal>
-        </>
+        </div>
     )
 }
 
-const MapPage = () => {
-    const points = [
-        { id: 1, lat: 55.7558, lng: 37.6173, title: 'Красная площадь' },
-        { id: 2, lat: 55.7494, lng: 37.6205, title: 'Парк Зарядье' },
+const ListPage = () => {
+    const items = [
+        { id: 1, text: 'Первый пункт' },
+        { id: 2, text: 'Второй пункт' },
+        { id: 3, text: 'Третий пункт' },
     ];
 
-    return <Map center={[55.7558, 37.6173]} zoom={13} points={points} />
+    return <List items={items} />
 }
 
 export default function App() {
     return (
         <>
-            <nav>
+            <nav className={styles.nav}>
                 <Link to="/">Главная</Link>
-                <Link to="/map">Карта</Link>
+                <Link to="/list">Список</Link>
             </nav>
 
             <Routes>
                 <Route path="/" element={<HomePage />} />
-                <Route path="/map" element={<MapPage />} />
+                <Route path="/list" element={<ListPage />} />
             </Routes>
         </>
     );
